@@ -1,14 +1,18 @@
+
 # 🚀 MARS ROVER
 ### DSA Semester Final Project | C++11 & Raylib
 
-<!-- YOUTUBE VIDEO DEMONSTRATION -->
-<div align="center">
+---
 
 ## 🎥 Project Demonstration
 
-**[▶ Watch the Mars Rover Simulation on YouTube](YOUR_YOUTUBE_VIDEO_LINK_HERE)**
+<!-- Add your YouTube video link or thumbnail here -->
 
-<!-- Replace the link above with your YouTube video URL or embed a thumbnail here. -->
+<div align="center">
+
+[![Mars Rover Demonstration](https://img.youtube.com/vi/YOUR_VIDEO_ID_HERE/maxresdefault.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID_HERE)
+
+**▶ Watch the Full Project Demonstration**
 
 </div>
 
@@ -28,6 +32,8 @@ The project demonstrates the practical implementation of data structures and alg
 - **Allowed Standard Libraries:** `<iostream>`, `<string>`, `<cmath>`
 - **Raylib Usage:** Exclusively for opening the window and drawing graphics.
 
+---
+
 ## ⚙️ How to Build
 
 ### Windows (Recommended — Raylib Installer)
@@ -38,19 +44,19 @@ The project demonstrates the practical implementation of data structures and alg
 ### Dev-C++ (TDM-GCC)
 
 1. Go to **File → New → Project → Console Application → C++**.
-2. Add **ALL files** from the `src` folder:
+2. Add ALL files from the `src` folder:
    - Project → Add to Project
 3. Open **Project → Project Options → Parameters**.
 
-   **C++ Compiler:**
-   ```bash
-   -std=c++11
-   ```
+**C++ Compiler:**
+```bash
+-std=c++11
+```
 
-   **Linker:**
-   ```bash
-   -lraylib -lopengl32 -lgdi32 -lwinmm
-   ```
+**Linker:**
+```bash
+-lraylib -lopengl32 -lgdi32 -lwinmm
+```
 
 4. Under **Directories**:
    - Include: `<raylib>\src`
@@ -66,6 +72,8 @@ make
 
 Requires Raylib. Set `RAYLIB=/path` if Raylib is not installed in `/usr/local`.
 
+---
+
 ## 🧪 Testing Without a Window
 
 The data structures and algorithms can be tested independently without Raylib.
@@ -79,6 +87,8 @@ make test
 This executes:
 - Data structure checks
 - Algorithm checks
+
+---
 
 ## 🎮 Controls
 
@@ -106,6 +116,8 @@ This executes:
 
 The rover drives autonomously during a mission. There is no click-to-drive functionality.
 
+---
+
 ## 🔋 Energy Management System
 
 The rover operates with a battery capacity of **400 energy units**.
@@ -125,6 +137,8 @@ The rover operates with a battery capacity of **400 energy units**.
 - When the battery reaches the red line (**20%**) or no remaining sample is affordable, the rover automatically returns home.
 - It uses **Dijkstra's Algorithm** to calculate the cheapest route back.
 - The rover recharges at the base for **2 seconds** before continuing the mission.
+
+---
 
 ## 🧠 Data Structures & Algorithms
 
@@ -157,13 +171,15 @@ All data structures and algorithms are implemented manually using C++11.
 | Merge Sort | Sorting |
 | Quick Sort | Sorting |
 
+---
+
 ## 📁 Project Structure
 
 ```text
 Mars-Rover-Simulation/
 │
 ├── Makefile
-├── README.txt
+├── README.md
 ├── build.bat
 │
 ├── fonts/
@@ -195,6 +211,8 @@ Mars-Rover-Simulation/
 └── tests/
     └── Console tests
 ```
+
+---
 
 ## 🔤 Font
 
