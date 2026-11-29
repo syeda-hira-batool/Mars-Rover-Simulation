@@ -6,13 +6,11 @@
 
 ## 🎥 Project Demonstration
 
-<!-- Add your YouTube video link or thumbnail here -->
-
 <div align="center">
 
-[![Mars Rover Demonstration](https://img.youtube.com/vi/YOUR_VIDEO_ID_HERE/maxresdefault.jpg)]([https://www.youtube.com/watch?v=YOUR_VIDEO_ID_HERE](https://youtu.be/odEDL4jvIig?si=YipcqJ-UnZnChs4p))
+[![Mars Rover Demonstration](https://img.youtube.com/vi/odEDL4jvIig/maxresdefault.jpg)](https://www.youtube.com/watch?v=odEDL4jvIig)
 
-**▶ Watch the Full Project Demonstration**
+**▶ [Watch the Full Project Demonstration](https://www.youtube.com/watch?v=odEDL4jvIig)**
 
 </div>
 
@@ -29,7 +27,7 @@ The project demonstrates the practical implementation of data structures and alg
 - **Language:** C++11
 - **Graphics Library:** Raylib
 - **Data Structures & Algorithms:** Implemented from scratch.
-- **Allowed Standard Libraries:** `<iostream>`, `<string>`, `<cmath>`
+- **Allowed Standard Libraries:** `iostream`, `string`, `cmath`
 - **Raylib Usage:** Exclusively for opening the window and drawing graphics.
 
 ---
@@ -49,18 +47,20 @@ The project demonstrates the practical implementation of data structures and alg
 3. Open **Project → Project Options → Parameters**.
 
 **C++ Compiler:**
+
 ```bash
 -std=c++11
 ```
 
 **Linker:**
+
 ```bash
 -lraylib -lopengl32 -lgdi32 -lwinmm
 ```
 
 4. Under **Directories**:
-   - Include: `<raylib>\src`
-   - Library: `<raylib>\src`
+   - Include: `<raylib>/src`
+   - Library: `<raylib>/src`
 
 ### Linux / macOS
 
@@ -228,6 +228,6 @@ The project uses **Helvetica**.
 
 ### 🌌 Exploring Mars, One Algorithm at a Time.
 
-**Mars Rover — Data Structures & Algorithms Semester Final Project**
+**Mars Rover — Data Structures & Algorithms Semester 3 Final Project**
 
 </div>
