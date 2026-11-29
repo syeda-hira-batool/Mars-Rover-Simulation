@@ -378,6 +378,48 @@ inline SpanningTree kruskal(const Terrain& t) {
     return tree;
 }
 
+// ----------------------------------------------------------------------------
+//  Route along a spanning tree.  A tree has exactly ONE route between two
+//  cells. build() remembers the neighbours of every cell inside the tree and
+//  path() walks along those links (with a queue, like BFS) from start until it
+//  reaches the goal.  Used by the Analysis screen to compare Prim and Kruskal
+//  with the real path finders.
+// ----------------------------------------------------------------------------
+struct SpanningTreeWalker {
+    int neighbour[MAX_CELLS][4];
+    int degree[MAX_CELLS];
+
+    void build(const SpanningTree& tree) {
+        for (int i = 0; i < MAX_CELLS; i++) degree[i] = 0;
+        for (int i = 0; i < tree.linkCount; i++) {
+            int a = tree.from[i], b = tree.to[i];
+            neighbour[a][degree[a]++] = b;
+            neighbour[b][degree[b]++] = a;
+        }
+    }
+
+    PathResult path(const Terrain& t, int start, int goal) const {
+        PathResult res;
+        int  parent[MAX_CELLS];
+        bool seen[MAX_CELLS];
+        for (int i = 0; i < MAX_CELLS; i++) { parent[i] = -1; seen[i] = false; }
+
+        Queue queue;
+        queue.enqueue(start);
+        seen[start] = true;
+        while (!queue.empty()) {
+            int u = queue.dequeue();
+            res.visited[res.visitedCount++] = u;
+            if (u == goal) { buildPath(t, parent, goal, res); break; }
+            for (int i = 0; i < degree[u]; i++) {
+                int v = neighbour[u][i];
+                if (!seen[v]) { seen[v] = true; parent[v] = u; queue.enqueue(v); }
+            }
+        }
+        return res;
+    }
+};
+
 // ============================================================================
 //  SORTING   (the arrays hold at most MAX_SORT numbers)
 // ============================================================================
