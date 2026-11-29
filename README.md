@@ -10,7 +10,7 @@
 
 <div align="center">
 
-[![Mars Rover Demonstration](https://img.youtube.com/vi/YOUR_VIDEO_ID_HERE/maxresdefault.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID_HERE)
+[![Mars Rover Demonstration](https://img.youtube.com/vi/YOUR_VIDEO_ID_HERE/maxresdefault.jpg)]([https://www.youtube.com/watch?v=YOUR_VIDEO_ID_HERE](https://youtu.be/odEDL4jvIig?si=YipcqJ-UnZnChs4p))
 
 **▶ Watch the Full Project Demonstration**
 
